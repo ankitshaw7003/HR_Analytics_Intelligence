@@ -1,0 +1,76 @@
+{
+  "dataset": "data/raw/WA_Fn-UseC_-HR-Employee-Attrition.csv",
+  "dataset_rows": 1470,
+  "feature_count": 30,
+  "target": "Attrition",
+  "positive_class": "Yes",
+  "positive_class_prevalence": 0.16122448979591836,
+  "random_state": 42,
+  "test_size": 0.2,
+  "cross_validation_folds": 5,
+  "selection_metric": "average_precision",
+  "selected_model": "logistic_regression",
+  "cross_validation": {
+    "logistic_regression": {
+      "average_precision": {
+        "mean": 0.6058279174287123,
+        "std": 0.09139457909468718
+      },
+      "roc_auc": {
+        "mean": 0.827286490337519,
+        "std": 0.03168563017661223
+      },
+      "balanced_accuracy": {
+        "mean": 0.74668080754108,
+        "std": 0.029545752878404573
+      }
+    },
+    "random_forest": {
+      "average_precision": {
+        "mean": 0.5683411826302616,
+        "std": 0.0648772949618332
+      },
+      "roc_auc": {
+        "mean": 0.8067901834265714,
+        "std": 0.035289409301838805
+      },
+      "balanced_accuracy": {
+        "mean": 0.6139460325941759,
+        "std": 0.037230497992528346
+      }
+    }
+  },
+  "held_out_test_metrics": {
+    "threshold": 0.5,
+    "roc_auc": 0.8031699543457662,
+    "average_precision": 0.5612212444049638,
+    "precision": 0.3488372093023256,
+    "recall": 0.6382978723404256,
+    "f1": 0.45112781954887216,
+    "balanced_accuracy": 0.705788612283573,
+    "confusion_matrix": {
+      "labels": [
+        "No Attrition (0)",
+        "Attrition (1)"
+      ],
+      "matrix": [
+        [
+          191,
+          56
+        ],
+        [
+          17,
+          30
+        ]
+      ]
+    }
+  },
+  "limitations": [
+    "Dataset is synthetic and static, not actual employee records.",
+    "Results describe associations and predictive performance, not causality.",
+    "A single held-out split provides limited uncertainty information.",
+    "Class-weighted models may produce poorly calibrated probabilities.",
+    "Threshold 0.5 is a baseline and is not an optimized business threshold.",
+    "Feature importance does not establish causal influence."
+  ]
+}

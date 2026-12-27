@@ -1,0 +1,738 @@
+{
+  "dataset_rows": 1470,
+  "target": "Attrition",
+  "target_distribution": {
+    "No": 1233,
+    "Yes": 237
+  },
+  "alpha": 0.05,
+  "multiple_testing_method": "Benjamini-Hochberg FDR",
+  "categorical_test_family": {
+    "test": "Chi-square test of independence",
+    "effect_size": "Bias-corrected Cramer's V",
+    "confidence_interval": "Wilson 95% intervals for group attrition rates",
+    "results": [
+      {
+        "feature": "Department",
+        "test": "chi_square",
+        "status": "ok",
+        "sample_size": 1470,
+        "chi2": 10.79600732241067,
+        "degrees_of_freedom": 2,
+        "p_value": 0.004525606574479633,
+        "cramers_v_bias_corrected": 0.07737459353444216,
+        "expected_frequency_warning": false,
+        "minimum_expected_frequency": 10.157142857142857,
+        "groups": [
+          {
+            "group": "Human Resources",
+            "employee_count": 63,
+            "attrition_count": 12,
+            "attrition_rate": 0.19047619047619047,
+            "attrition_rate_pct": 19.047619047619047,
+            "wilson_95_ci": {
+              "lower_pct": 11.246191872292465,
+              "upper_pct": 30.406787149874546
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "Research & Development",
+            "employee_count": 961,
+            "attrition_count": 133,
+            "attrition_rate": 0.1383975026014568,
+            "attrition_rate_pct": 13.839750260145681,
+            "wilson_95_ci": {
+              "lower_pct": 11.800066869851031,
+              "upper_pct": 16.16737341308579
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "Sales",
+            "employee_count": 446,
+            "attrition_count": 92,
+            "attrition_rate": 0.2062780269058296,
+            "attrition_rate_pct": 20.62780269058296,
+            "wilson_95_ci": {
+              "lower_pct": 17.131022788033917,
+              "upper_pct": 24.626235271981255
+            },
+            "small_sample_warning": false
+          }
+        ],
+        "fdr_adjusted_p_value": 0.006034142099306177,
+        "statistically_significant_after_fdr": true
+      },
+      {
+        "feature": "JobRole",
+        "test": "chi_square",
+        "status": "ok",
+        "sample_size": 1470,
+        "chi2": 86.19025367670434,
+        "degrees_of_freedom": 8,
+        "p_value": 2.7524816380506575e-15,
+        "cramers_v_bias_corrected": 0.2307014845350407,
+        "expected_frequency_warning": false,
+        "minimum_expected_frequency": 8.383673469387755,
+        "groups": [
+          {
+            "group": "Healthcare Representative",
+            "employee_count": 131,
+            "attrition_count": 9,
+            "attrition_rate": 0.06870229007633588,
+            "attrition_rate_pct": 6.870229007633588,
+            "wilson_95_ci": {
+              "lower_pct": 3.6562545650761704,
+              "upper_pct": 12.54162627344092
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "Human Resources",
+            "employee_count": 52,
+            "attrition_count": 12,
+            "attrition_rate": 0.23076923076923078,
+            "attrition_rate_pct": 23.076923076923077,
+            "wilson_95_ci": {
+              "lower_pct": 13.724260925492748,
+              "upper_pct": 36.13378255809984
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "Laboratory Technician",
+            "employee_count": 259,
+            "attrition_count": 62,
+            "attrition_rate": 0.23938223938223938,
+            "attrition_rate_pct": 23.93822393822394,
+            "wilson_95_ci": {
+              "lower_pct": 19.146494664001988,
+              "upper_pct": 29.49174505445329
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "Manager",
+            "employee_count": 102,
+            "attrition_count": 5,
+            "attrition_rate": 0.049019607843137254,
+            "attrition_rate_pct": 4.901960784313726,
+            "wilson_95_ci": {
+              "lower_pct": 2.1117596548914297,
+              "upper_pct": 10.965780068122896
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "Manufacturing Director",
+            "employee_count": 145,
+            "attrition_count": 10,
+            "attrition_rate": 0.06896551724137931,
+            "attrition_rate_pct": 6.896551724137931,
+            "wilson_95_ci": {
+              "lower_pct": 3.788895327564535,
+              "upper_pct": 12.2291274797874
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "Research Director",
+            "employee_count": 80,
+            "attrition_count": 2,
+            "attrition_rate": 0.025,
+            "attrition_rate_pct": 2.5,
+            "wilson_95_ci": {
+              "lower_pct": 0.6882893202970648,
+              "upper_pct": 8.66443298557801
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "Research Scientist",
+            "employee_count": 292,
+            "attrition_count": 47,
+            "attrition_rate": 0.16095890410958905,
+            "attrition_rate_pct": 16.095890410958905,
+            "wilson_95_ci": {
+              "lower_pct": 12.325428908880555,
+              "upper_pct": 20.74683189280601
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "Sales Executive",
+            "employee_count": 326,
+            "attrition_count": 57,
+            "attrition_rate": 0.17484662576687116,
+            "attrition_rate_pct": 17.484662576687114,
+            "wilson_95_ci": {
+              "lower_pct": 13.746766200440238,
+              "upper_pct": 21.97993087457912
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "Sales Representative",
+            "employee_count": 83,
+            "attrition_count": 33,
+            "attrition_rate": 0.39759036144578314,
+            "attrition_rate_pct": 39.75903614457831,
+            "wilson_95_ci": {
+              "lower_pct": 29.90893171041682,
+              "upper_pct": 50.5151649930935
+            },
+            "small_sample_warning": false
+          }
+        ],
+        "fdr_adjusted_p_value": 1.100992655220263e-14,
+        "statistically_significant_after_fdr": true
+      },
+      {
+        "feature": "Gender",
+        "test": "chi_square",
+        "status": "ok",
+        "sample_size": 1470,
+        "chi2": 1.2752163602205182,
+        "degrees_of_freedom": 1,
+        "p_value": 0.25879037049115644,
+        "cramers_v_bias_corrected": 0.013670630876739554,
+        "expected_frequency_warning": false,
+        "minimum_expected_frequency": 94.8,
+        "groups": [
+          {
+            "group": "Female",
+            "employee_count": 588,
+            "attrition_count": 87,
+            "attrition_rate": 0.14795918367346939,
+            "attrition_rate_pct": 14.795918367346939,
+            "wilson_95_ci": {
+              "lower_pct": 12.154775036909385,
+              "upper_pct": 17.894059185529475
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "Male",
+            "employee_count": 882,
+            "attrition_count": 150,
+            "attrition_rate": 0.17006802721088435,
+            "attrition_rate_pct": 17.006802721088434,
+            "wilson_95_ci": {
+              "lower_pct": 14.671727369398809,
+              "upper_pct": 19.62802861912685
+            },
+            "small_sample_warning": false
+          }
+        ],
+        "fdr_adjusted_p_value": 0.25879037049115644,
+        "statistically_significant_after_fdr": false
+      },
+      {
+        "feature": "OverTime",
+        "test": "chi_square",
+        "status": "ok",
+        "sample_size": 1470,
+        "chi2": 89.04387862461931,
+        "degrees_of_freedom": 1,
+        "p_value": 3.8615179104329046e-21,
+        "cramers_v_bias_corrected": 0.24481448317037538,
+        "expected_frequency_warning": false,
+        "minimum_expected_frequency": 67.06938775510204,
+        "groups": [
+          {
+            "group": "No",
+            "employee_count": 1054,
+            "attrition_count": 110,
+            "attrition_rate": 0.10436432637571158,
+            "attrition_rate_pct": 10.436432637571158,
+            "wilson_95_ci": {
+              "lower_pct": 8.732129555122462,
+              "upper_pct": 12.428078995432715
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "Yes",
+            "employee_count": 416,
+            "attrition_count": 127,
+            "attrition_rate": 0.30528846153846156,
+            "attrition_rate_pct": 30.528846153846157,
+            "wilson_95_ci": {
+              "lower_pct": 26.29822980581697,
+              "upper_pct": 35.11577622039899
+            },
+            "small_sample_warning": false
+          }
+        ],
+        "fdr_adjusted_p_value": 3.0892143283463236e-20,
+        "statistically_significant_after_fdr": true
+      },
+      {
+        "feature": "BusinessTravel",
+        "test": "chi_square",
+        "status": "ok",
+        "sample_size": 1470,
+        "chi2": 24.182413685655174,
+        "degrees_of_freedom": 2,
+        "p_value": 5.608614476449931e-06,
+        "cramers_v_bias_corrected": 0.12287973746788898,
+        "expected_frequency_warning": false,
+        "minimum_expected_frequency": 24.183673469387756,
+        "groups": [
+          {
+            "group": "Non-Travel",
+            "employee_count": 150,
+            "attrition_count": 12,
+            "attrition_rate": 0.08,
+            "attrition_rate_pct": 8.0,
+            "wilson_95_ci": {
+              "lower_pct": 4.635364151865291,
+              "upper_pct": 13.462136375053147
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "Travel_Frequently",
+            "employee_count": 277,
+            "attrition_count": 69,
+            "attrition_rate": 0.2490974729241877,
+            "attrition_rate_pct": 24.90974729241877,
+            "wilson_95_ci": {
+              "lower_pct": 20.183136282480177,
+              "upper_pct": 30.32274679344208
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "Travel_Rarely",
+            "employee_count": 1043,
+            "attrition_count": 156,
+            "attrition_rate": 0.14956855225311602,
+            "attrition_rate_pct": 14.956855225311601,
+            "wilson_95_ci": {
+              "lower_pct": 12.921158908542601,
+              "upper_pct": 17.24973814176159
+            },
+            "small_sample_warning": false
+          }
+        ],
+        "fdr_adjusted_p_value": 8.973783162319889e-06,
+        "statistically_significant_after_fdr": true
+      },
+      {
+        "feature": "MaritalStatus",
+        "test": "chi_square",
+        "status": "ok",
+        "sample_size": 1470,
+        "chi2": 46.163676540848705,
+        "degrees_of_freedom": 2,
+        "p_value": 9.45551106034083e-11,
+        "cramers_v_bias_corrected": 0.17338643559557856,
+        "expected_frequency_warning": false,
+        "minimum_expected_frequency": 52.720408163265304,
+        "groups": [
+          {
+            "group": "Divorced",
+            "employee_count": 327,
+            "attrition_count": 33,
+            "attrition_rate": 0.10091743119266056,
+            "attrition_rate_pct": 10.091743119266056,
+            "wilson_95_ci": {
+              "lower_pct": 7.276420313836598,
+              "upper_pct": 13.833829613620663
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "Married",
+            "employee_count": 673,
+            "attrition_count": 84,
+            "attrition_rate": 0.12481426448736999,
+            "attrition_rate_pct": 12.481426448736999,
+            "wilson_95_ci": {
+              "lower_pct": 10.195348604902959,
+              "upper_pct": 15.193382623249779
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "Single",
+            "employee_count": 470,
+            "attrition_count": 120,
+            "attrition_rate": 0.2553191489361702,
+            "attrition_rate_pct": 25.53191489361702,
+            "wilson_95_ci": {
+              "lower_pct": 21.799198232176078,
+              "upper_pct": 29.661359783910456
+            },
+            "small_sample_warning": false
+          }
+        ],
+        "fdr_adjusted_p_value": 1.891102212068166e-10,
+        "statistically_significant_after_fdr": true
+      },
+      {
+        "feature": "EducationField",
+        "test": "chi_square",
+        "status": "ok",
+        "sample_size": 1470,
+        "chi2": 16.024674119585427,
+        "degrees_of_freedom": 5,
+        "p_value": 0.006773980139025207,
+        "cramers_v_bias_corrected": 0.08661737787742169,
+        "expected_frequency_warning": true,
+        "minimum_expected_frequency": 4.353061224489796,
+        "groups": [
+          {
+            "group": "Human Resources",
+            "employee_count": 27,
+            "attrition_count": 7,
+            "attrition_rate": 0.25925925925925924,
+            "attrition_rate_pct": 25.925925925925924,
+            "wilson_95_ci": {
+              "lower_pct": 13.170374561907188,
+              "upper_pct": 44.67857131455307
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "Life Sciences",
+            "employee_count": 606,
+            "attrition_count": 89,
+            "attrition_rate": 0.14686468646864687,
+            "attrition_rate_pct": 14.686468646864686,
+            "wilson_95_ci": {
+              "lower_pct": 12.090760557369682,
+              "upper_pct": 17.727064418376877
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "Marketing",
+            "employee_count": 159,
+            "attrition_count": 35,
+            "attrition_rate": 0.22012578616352202,
+            "attrition_rate_pct": 22.0125786163522,
+            "wilson_95_ci": {
+              "lower_pct": 16.274896388552367,
+              "upper_pct": 29.070717287140308
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "Medical",
+            "employee_count": 464,
+            "attrition_count": 63,
+            "attrition_rate": 0.13577586206896552,
+            "attrition_rate_pct": 13.577586206896552,
+            "wilson_95_ci": {
+              "lower_pct": 10.758266955719337,
+              "upper_pct": 16.995036299616444
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "Other",
+            "employee_count": 82,
+            "attrition_count": 11,
+            "attrition_rate": 0.13414634146341464,
+            "attrition_rate_pct": 13.414634146341465,
+            "wilson_95_ci": {
+              "lower_pct": 7.658691429563845,
+              "upper_pct": 22.44501274288252
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "Technical Degree",
+            "employee_count": 132,
+            "attrition_count": 32,
+            "attrition_rate": 0.24242424242424243,
+            "attrition_rate_pct": 24.242424242424242,
+            "wilson_95_ci": {
+              "lower_pct": 17.72746263797699,
+              "upper_pct": 32.21418213649679
+            },
+            "small_sample_warning": false
+          }
+        ],
+        "fdr_adjusted_p_value": 0.007741691587457379,
+        "statistically_significant_after_fdr": true
+      },
+      {
+        "feature": "JobLevel",
+        "test": "chi_square",
+        "status": "ok",
+        "sample_size": 1470,
+        "chi2": 72.5290131066739,
+        "degrees_of_freedom": 4,
+        "p_value": 6.634684715458957e-15,
+        "cramers_v_bias_corrected": 0.2159821266856756,
+        "expected_frequency_warning": false,
+        "minimum_expected_frequency": 11.124489795918368,
+        "groups": [
+          {
+            "group": "1",
+            "employee_count": 543,
+            "attrition_count": 143,
+            "attrition_rate": 0.26335174953959484,
+            "attrition_rate_pct": 26.335174953959484,
+            "wilson_95_ci": {
+              "lower_pct": 22.806066884273648,
+              "upper_pct": 30.19676495034249
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "2",
+            "employee_count": 534,
+            "attrition_count": 52,
+            "attrition_rate": 0.09737827715355805,
+            "attrition_rate_pct": 9.737827715355806,
+            "wilson_95_ci": {
+              "lower_pct": 7.503386029150047,
+              "upper_pct": 12.547403483646951
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "3",
+            "employee_count": 218,
+            "attrition_count": 32,
+            "attrition_rate": 0.14678899082568808,
+            "attrition_rate_pct": 14.678899082568808,
+            "wilson_95_ci": {
+              "lower_pct": 10.593583300232757,
+              "upper_pct": 19.987471828658975
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "4",
+            "employee_count": 106,
+            "attrition_count": 5,
+            "attrition_rate": 0.04716981132075472,
+            "attrition_rate_pct": 4.716981132075472,
+            "wilson_95_ci": {
+              "lower_pct": 2.0314072962303893,
+              "upper_pct": 10.569899140612376
+            },
+            "small_sample_warning": false
+          },
+          {
+            "group": "5",
+            "employee_count": 69,
+            "attrition_count": 5,
+            "attrition_rate": 0.07246376811594203,
+            "attrition_rate_pct": 7.246376811594203,
+            "wilson_95_ci": {
+              "lower_pct": 3.134777142998149,
+              "upper_pct": 15.86739420939903
+            },
+            "small_sample_warning": false
+          }
+        ],
+        "fdr_adjusted_p_value": 1.7692492574557217e-14,
+        "statistically_significant_after_fdr": true
+      }
+    ]
+  },
+  "numeric_test_family": {
+    "test": "Mann-Whitney U, two-sided",
+    "effect_size": "Cliff's delta",
+    "results": [
+      {
+        "feature": "Age",
+        "test": "mann_whitney_u",
+        "status": "ok",
+        "retained_count": 1233,
+        "attrition_count": 237,
+        "retained_mean": 37.561232765612324,
+        "attrition_mean": 33.607594936708864,
+        "retained_median": 36.0,
+        "attrition_median": 32.0,
+        "median_difference_attrition_minus_retained": -4.0,
+        "u_statistic": 185362.0,
+        "p_value": 5.304342075341702e-11,
+        "cliffs_delta_retained_vs_attrition": 0.2686425684670164,
+        "effect_magnitude": "small",
+        "interpretation": "Positive Cliff's delta means retained employee values tend to be larger; negative means attrited employee values tend to be larger.",
+        "fdr_adjusted_p_value": 8.840570125569504e-11,
+        "statistically_significant_after_fdr": true
+      },
+      {
+        "feature": "MonthlyIncome",
+        "test": "mann_whitney_u",
+        "status": "ok",
+        "retained_count": 1233,
+        "attrition_count": 237,
+        "retained_mean": 6832.739659367397,
+        "attrition_mean": 4787.0928270042195,
+        "retained_median": 5204.0,
+        "attrition_median": 3202.0,
+        "median_difference_attrition_minus_retained": -2002.0,
+        "u_statistic": 191600.5,
+        "p_value": 2.9508309172888725e-14,
+        "cliffs_delta_retained_vs_attrition": 0.31133970522310167,
+        "effect_magnitude": "small",
+        "interpretation": "Positive Cliff's delta means retained employee values tend to be larger; negative means attrited employee values tend to be larger.",
+        "fdr_adjusted_p_value": 1.4754154586444361e-13,
+        "statistically_significant_after_fdr": true
+      },
+      {
+        "feature": "YearsAtCompany",
+        "test": "mann_whitney_u",
+        "status": "ok",
+        "retained_count": 1233,
+        "attrition_count": 237,
+        "retained_mean": 7.369018653690187,
+        "attrition_mean": 5.1308016877637135,
+        "retained_median": 6.0,
+        "attrition_median": 3.0,
+        "median_difference_attrition_minus_retained": -3.0,
+        "u_statistic": 189639.0,
+        "p_value": 2.9161913699564144e-13,
+        "cliffs_delta_retained_vs_attrition": 0.2979149342449721,
+        "effect_magnitude": "small",
+        "interpretation": "Positive Cliff's delta means retained employee values tend to be larger; negative means attrited employee values tend to be larger.",
+        "fdr_adjusted_p_value": 9.720637899854715e-13,
+        "statistically_significant_after_fdr": true
+      },
+      {
+        "feature": "YearsInCurrentRole",
+        "test": "mann_whitney_u",
+        "status": "ok",
+        "retained_count": 1233,
+        "attrition_count": 237,
+        "retained_mean": 4.484184914841849,
+        "attrition_mean": 2.9029535864978904,
+        "retained_median": 3.0,
+        "attrition_median": 2.0,
+        "median_difference_attrition_minus_retained": -1.0,
+        "u_statistic": 187007.0,
+        "p_value": 4.429559530312776e-12,
+        "cliffs_delta_retained_vs_attrition": 0.2799011706893071,
+        "effect_magnitude": "small",
+        "interpretation": "Positive Cliff's delta means retained employee values tend to be larger; negative means attrited employee values tend to be larger.",
+        "fdr_adjusted_p_value": 1.107389882578194e-11,
+        "statistically_significant_after_fdr": true
+      },
+      {
+        "feature": "YearsWithCurrManager",
+        "test": "mann_whitney_u",
+        "status": "ok",
+        "retained_count": 1233,
+        "attrition_count": 237,
+        "retained_mean": 4.367396593673966,
+        "attrition_mean": 2.852320675105485,
+        "retained_median": 3.0,
+        "attrition_median": 2.0,
+        "median_difference_attrition_minus_retained": -1.0,
+        "u_statistic": 185859.5,
+        "p_value": 1.806754258314441e-11,
+        "cliffs_delta_retained_vs_attrition": 0.27204752567406176,
+        "effect_magnitude": "small",
+        "interpretation": "Positive Cliff's delta means retained employee values tend to be larger; negative means attrited employee values tend to be larger.",
+        "fdr_adjusted_p_value": 3.613508516628882e-11,
+        "statistically_significant_after_fdr": true
+      },
+      {
+        "feature": "TotalWorkingYears",
+        "test": "mann_whitney_u",
+        "status": "ok",
+        "retained_count": 1233,
+        "attrition_count": 237,
+        "retained_mean": 11.862935928629359,
+        "attrition_mean": 8.244725738396625,
+        "retained_median": 10.0,
+        "attrition_median": 7.0,
+        "median_difference_attrition_minus_retained": -3.0,
+        "u_statistic": 191654.0,
+        "p_value": 2.3995693647989518e-14,
+        "cliffs_delta_retained_vs_attrition": 0.311705866450392,
+        "effect_magnitude": "small",
+        "interpretation": "Positive Cliff's delta means retained employee values tend to be larger; negative means attrited employee values tend to be larger.",
+        "fdr_adjusted_p_value": 1.4754154586444361e-13,
+        "statistically_significant_after_fdr": true
+      },
+      {
+        "feature": "DistanceFromHome",
+        "test": "mann_whitney_u",
+        "status": "ok",
+        "retained_count": 1233,
+        "attrition_count": 237,
+        "retained_mean": 8.915652879156529,
+        "attrition_mean": 10.632911392405063,
+        "retained_median": 7.0,
+        "attrition_median": 9.0,
+        "median_difference_attrition_minus_retained": 2.0,
+        "u_statistic": 127995.5,
+        "p_value": 0.0023870470273627984,
+        "cliffs_delta_retained_vs_attrition": -0.12398150714698807,
+        "effect_magnitude": "negligible",
+        "interpretation": "Positive Cliff's delta means retained employee values tend to be larger; negative means attrited employee values tend to be larger.",
+        "fdr_adjusted_p_value": 0.002652274474847554,
+        "statistically_significant_after_fdr": true
+      },
+      {
+        "feature": "JobSatisfaction",
+        "test": "mann_whitney_u",
+        "status": "ok",
+        "retained_count": 1233,
+        "attrition_count": 237,
+        "retained_mean": 2.778588807785888,
+        "attrition_mean": 2.4683544303797467,
+        "retained_median": 3.0,
+        "attrition_median": 3.0,
+        "median_difference_attrition_minus_retained": 0.0,
+        "u_statistic": 168858.5,
+        "p_value": 7.957917840891011e-05,
+        "cliffs_delta_retained_vs_attrition": 0.15569038501681945,
+        "effect_magnitude": "small",
+        "interpretation": "Positive Cliff's delta means retained employee values tend to be larger; negative means attrited employee values tend to be larger.",
+        "fdr_adjusted_p_value": 0.0001136845405841573,
+        "statistically_significant_after_fdr": true
+      },
+      {
+        "feature": "EnvironmentSatisfaction",
+        "test": "mann_whitney_u",
+        "status": "ok",
+        "retained_count": 1233,
+        "attrition_count": 237,
+        "retained_mean": 2.7712895377128954,
+        "attrition_mean": 2.4641350210970465,
+        "retained_median": 3.0,
+        "attrition_median": 3.0,
+        "median_difference_attrition_minus_retained": 0.0,
+        "u_statistic": 167434.0,
+        "p_value": 0.00021730490274301747,
+        "cliffs_delta_retained_vs_attrition": 0.14594091458177202,
+        "effect_magnitude": "negligible",
+        "interpretation": "Positive Cliff's delta means retained employee values tend to be larger; negative means attrited employee values tend to be larger.",
+        "fdr_adjusted_p_value": 0.00027163112842877184,
+        "statistically_significant_after_fdr": true
+      },
+      {
+        "feature": "WorkLifeBalance",
+        "test": "mann_whitney_u",
+        "status": "ok",
+        "retained_count": 1233,
+        "attrition_count": 237,
+        "retained_mean": 2.781021897810219,
+        "attrition_mean": 2.6582278481012658,
+        "retained_median": 3.0,
+        "attrition_median": 3.0,
+        "median_difference_attrition_minus_retained": 0.0,
+        "u_statistic": 156511.5,
+        "p_value": 0.046472995919787874,
+        "cliffs_delta_retained_vs_attrition": 0.07118584906628887,
+        "effect_magnitude": "negligible",
+        "interpretation": "Positive Cliff's delta means retained employee values tend to be larger; negative means attrited employee values tend to be larger.",
+        "fdr_adjusted_p_value": 0.046472995919787874,
+        "statistically_significant_after_fdr": true
+      }
+    ]
+  },
+  "interpretation_note": "Results are statistical associations in a static synthetic dataset. They do not establish causation or temporal trends. Mann-Whitney U tests compare distributions and are not generally tests of medians alone. Small groups and low expected contingency frequencies require caution."
+}

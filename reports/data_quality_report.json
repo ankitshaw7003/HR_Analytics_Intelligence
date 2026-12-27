@@ -1,0 +1,25 @@
+{
+    "dataset_path": "/Users/ankitshaw/Documents/GitHub/HR_Analytics_Intelligence/data/raw/WA_Fn-UseC_-HR-Employee-Attrition.csv",
+    "row_count": 1470,
+    "column_count": 35,
+    "missing_value_count": 0,
+    "duplicate_row_count": 0,
+    "duplicate_identifier_count": 0,
+    "missing_identifier_count": 0,
+    "invalid_target_count": 0,
+    "missing_target_count": 0,
+    "attrition_distribution": {
+        "No": 1233,
+        "Yes": 237
+    },
+    "constant_columns": [
+        "EmployeeCount",
+        "Over18",
+        "StandardHours"
+    ],
+    "warnings": [
+        "Constant columns detected: ['EmployeeCount', 'Over18', 'StandardHours']"
+    ],
+    "errors": [],
+    "validation_passed": true
+}
