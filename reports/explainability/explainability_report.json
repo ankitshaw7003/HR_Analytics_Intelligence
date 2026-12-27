@@ -1,0 +1,24 @@
+{
+  "dataset": "data/raw/WA_Fn-UseC_-HR-Employee-Attrition.csv",
+  "model": "reports/modeling/best_model_pipeline.joblib",
+  "model_type": "LogisticRegression",
+  "dataset_rows_explained": 1470,
+  "transformed_feature_count": 51,
+  "explanation_method": "Exact additive Logistic Regression contributions in transformed feature space",
+  "contribution_space": "log odds",
+  "global_ranking_metric": "mean absolute contribution",
+  "employee_top_driver_count": 5,
+  "validation": {
+    "contribution_sum_matches_decision_function": true,
+    "prediction_scores_from_fitted_pipeline": true
+  },
+  "limitations": [
+    "Dataset is synthetic and static.",
+    "Contributions explain model behavior, not causal employee attrition.",
+    "One-hot encoded category contributions depend on the fitted reference structure.",
+    "Numeric contributions use standardized feature values.",
+    "Model scores may not be calibrated real-world probabilities.",
+    "Employee-level explanations are sensitive HR information and should be access-controlled.",
+    "These outputs must not be used as automated employment decisions."
+  ]
+}
